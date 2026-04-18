@@ -1,0 +1,6 @@
+{
+  "name": "Aura: Personal AI",
+  "description": "A highly personalized, obedient AI assistant that understands you better than anyone else.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI Chat", "Voice Support", "Hinglish Support"]
+}
